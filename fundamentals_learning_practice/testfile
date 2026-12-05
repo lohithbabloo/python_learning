@@ -1,0 +1,6 @@
+2026-12-02 18:30:12 ERROR payment-service Database connection timeout
+2026-12-02 18:31:15 WARN auth-service Token validation took too long
+2026-12-02 18:32:10 INFO user-service User login successful
+18:32:10 INFO user-service User login successful
+2026-12-02 18:31:15 WARN auth-service Token validation took too long for service
+18:35:10 ERROR payment-service DB-503: Connection failed!
